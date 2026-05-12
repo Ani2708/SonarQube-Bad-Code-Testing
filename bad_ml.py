@@ -4,7 +4,7 @@ import random
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import accuracy_score
 
-password = "admin123"
+
 
 df = pd.read_csv("data.csv")
 
